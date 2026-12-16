@@ -1,0 +1,12 @@
+# Identified by static inspection. Historical versions were not verified.
+datasets
+huggingface_hub
+ipython
+matplotlib
+numpy
+openai
+pandas
+scikit-learn
+tiktoken
+torch
+tqdm
